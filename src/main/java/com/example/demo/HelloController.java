@@ -12,10 +12,10 @@ public class HelloController
         return "Server is running";
     }
 
-    @GetMapping("/hello/{name}")
-    public String hello(@PathVariable String name) 
+   @GetMapping("/hello/{name}")
+    public MessageResponse hello(@PathVariable String name) 
     {
-        return "Hello " + name;
+    return new MessageResponse("Hello " + name);
     }
 
     @PostMapping("/test")
